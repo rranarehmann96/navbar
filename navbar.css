@@ -1,0 +1,112 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:  sans-serif;
+}
+header{
+    width: 100%;
+    height: 100vh;
+    background:#d6cda4;
+}
+header>.head {
+    width: 100%;
+    padding: 1px;
+    background-color: #1c6758;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+}
+header>.head > div:nth-child(1) {
+    margin: 10px ;
+}
+header>.head > div:nth-child(2){
+      margin: 10px ;
+}
+header>.head > div:nth-child(1) > p{
+    font-weight: 700;
+    user-select: none;
+    color: #fff;
+}
+header>.head > div:nth-child(2)>ul{
+    list-style-type: none;
+    cursor: default;
+}
+header>.head > div:nth-child(2)>ul>li{
+    display: inline-block;
+    padding: 4px 6px;
+    border-radius: 50%;
+    background-color: #00a10fae;
+    margin: 0 1px ;
+    cursor: pointer;
+}
+header>.head > div:nth-child(2)>ul>li>span{
+    font-size: 14px;
+    color: #fff;
+}
+header>.menu {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #3d8361;
+}
+header>.menu>.logo{
+    font-family: cursive;
+    padding-left: 40px;
+    color: #fff;
+}
+header>.menu>nav>ul{
+    list-style-type: none;
+    display: flex;
+}
+header>.menu>.nav{
+    display: inline-block;
+}
+header>.menu>nav>ul>li>a{
+    display: inline-block;
+    padding: 24px 28px;
+    text-decoration: none;
+    font-size: 24px;
+    color: #fff;  
+}
+header>.content{
+    /* Yeh important change hai - full height ke liye */
+    width: 100%;
+    height: calc(100vh - 94px);  /* Full screen height minus header and menu */
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-image: url('https://imgv3.fotor.com/images/slider-image/A-clear-image-of-a-woman-wearing-red-sharpened-by-Fotors-image-sharpener.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+header>.content h2{
+    font-size: 48px;
+    color: #fff;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+    margin-bottom: 20px;
+    text-align: center;
+}
+header>.content h2 span{
+    color: #ffd700;
+}
+header>.content button{
+    padding: 12px 32px;
+    font-size: 18px;
+    font-weight: bold;
+    background-color: #1c6758;
+    color: #fff;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+header>.content button:hover{
+    background-color: #3d8361;
+    transform: scale(1.05);
+}
